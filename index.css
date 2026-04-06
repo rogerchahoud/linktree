@@ -1,0 +1,61 @@
+* {
+  font-size: 16px;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --primary: #6f6f6f;
+  --background: #f4f4f4;
+  --button: #e8b7c1;
+  --button-hover: #d99caa;
+  --card: #ffffff;
+  --text-secondary: #9a9a9a;
+}
+
+body {
+  background: var(--background);
+  font-family: Arial, sans-serif;
+}
+
+.card {
+  width: 100%;
+
+  padding: 16px;
+  margin-top: 14px;
+
+  border-radius: 16px;
+
+  background: linear-gradient(135deg, #e8b7c1, #f3d1d8);
+
+  color: white;
+
+  font-size: 16px;
+  font-weight: 600;
+
+  text-align: center;
+
+  cursor: pointer;
+
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.08);
+
+  transition: all 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-2px);
+
+  box-shadow: 0 10px 22px rgba(0, 0, 0, 0.12);
+}
+.button {
+  background: var(--button);
+  color: white;
+}
+
+.button:hover {
+  background: var(--button-hover);
+}
+
+.title {
+  color: var(--primary);
+}
